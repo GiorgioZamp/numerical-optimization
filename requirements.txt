@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+pandas
+jupyterlab
+jupytext
+cvxpy
+optuna
+scikit-optimize
+#torch   # oppure lascia commentato se non ti serve subito
